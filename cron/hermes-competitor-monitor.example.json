@@ -1,0 +1,8 @@
+{
+  "name": "example-facebook-ad-monitor-weekly",
+  "schedule": "0 14 * * 1",
+  "timezone": "America/New_York",
+  "enabled": false,
+  "kind": "cron",
+  "prompt": "IMPORTANT: You are running as a scheduled cron job. DELIVERY: The monitor CLI posts to Slack itself when configured with reports.slack=true. Do not call Slack tools separately.\n\nRun the reusable Facebook Ad Monitor repo:\n\ncd /absolute/path/to/facebook-ad-monitor\nfacebook-ad-monitor run --config config/example.brand.yaml --cron\n\nIf the command fails, report the exact error and do not attempt a manual Facebook scrape outside the repo."
+}

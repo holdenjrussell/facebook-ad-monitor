@@ -1,0 +1,27 @@
+brand:
+  name: CGK Linens
+  slug: cgk-linens
+  website_url: https://www.cgklinens.com
+
+slack:
+  # Replace with the destination Slack channel for recurring reports.
+  channel_id: C1234567890
+  # Leave blank for root-channel recurring posts; set for interactive thread replies.
+  thread_ts:
+
+reports:
+  limit: 15
+  media_type: both
+  slack: true
+  drive: true
+  quiet: false
+  threshold: 3
+  force: false
+
+competitors:
+  - name: Bedsure
+    country: US
+    enabled: true
+    # Fill after verifying resolution with:
+    # uv run --no-sync scripts/brand_resolver.py Bedsure --country US --json
+    # ad_library_url: https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&id=PAGE_ID&search_type=page

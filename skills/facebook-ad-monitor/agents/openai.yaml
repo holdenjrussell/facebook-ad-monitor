@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook Ad Monitor"
+  short_description: "Competitor ad monitoring CLI and reports"
+  default_prompt: "Use $facebook-ad-monitor to configure and run Facebook Ad Library competitor monitoring reports."

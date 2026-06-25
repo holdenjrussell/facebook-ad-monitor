@@ -1,0 +1,15 @@
+.env
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.log
+Downloads/
+workspace/
+brand/
+.clone-sessions/
+*.sqlite
+*.db
+*.db-shm
+*.db-wal

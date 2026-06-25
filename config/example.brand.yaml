@@ -1,0 +1,27 @@
+brand:
+  name: Example Brand
+  slug: example-brand
+  website_url: https://example.com
+
+slack:
+  channel_id: C1234567890
+  thread_ts:
+
+reports:
+  limit: 15
+  media_type: both
+  slack: true
+  drive: true
+  quiet: false
+  threshold: 3
+  force: false
+
+competitors:
+  - name: Competitor One
+    country: US
+    enabled: true
+    # Prefer explicit URLs for recurring jobs once verified.
+    # ad_library_url: https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=US&q=Competitor%20One&search_type=page
+  - name: Competitor Two
+    country: US
+    enabled: false
